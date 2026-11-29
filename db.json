@@ -1,0 +1,20 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Apples",
+      "price": 1.26
+    },
+    {
+      "id": "2",
+      "name": "Bananas",
+      "price": 3.8
+    },
+    {
+      "name": "Egg",
+      "price": 0.7,
+      "id": "85zhe5Z9c7o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

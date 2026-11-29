@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Список покупок</title>
+</head>
+<body>
+  <h1>Товары</h1>
+
+  <form id="product-form">
+    <input type="text" id="name-input" placeholder="Название" required>
+    <input type="number" id="price-input" placeholder="Цена" step="0.01" required>
+    <button type="submit">Добавить</button>
+  </form>
+
+  <ul id="product-list"></ul>
+
+  <script type="module" src="./dist/main.js"></script>
+</body>
+</html>
